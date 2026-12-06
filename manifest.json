@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "id": "io.github.07dcolem.meeting-clipboard",
   "name": "Meeting clipboard",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "author": "Dylan Coleman",
   "license": "MIT",
   "homepage": "https://github.com/07dcolem/omarchy-meeting-clipboard",
-  "description": "Opens the Teams or Zoom meeting on the clipboard.",
+  "description": "Reads the clipboard on click and asks before opening a meeting.",
   "kinds": [
     "bar-widget"
   ],
@@ -15,9 +15,103 @@
   },
   "barWidget": {
     "displayName": "Meeting clipboard",
-    "description": "Left click reads the clipboard once and opens the Teams or Zoom meeting. The bar shows a calendar mark.",
+    "description": "Left click reads the clipboard once and opens a confirmation panel for Teams, Zoom, Google Meet, Webex, GoTo, Jitsi, Whereby, Amazon Chime, or RingCentral. Right click opens settings.",
     "category": "Info",
     "allowMultiple": false,
-    "defaultSection": "right"
+    "defaultSection": "right",
+    "defaults": {
+      "teamsMode": "desktop",
+      "zoomMode": "desktop",
+      "meetMode": "browser",
+      "webexMode": "browser",
+      "gotoMode": "browser",
+      "jitsiMode": "browser",
+      "wherebyMode": "browser",
+      "chimeMode": "browser",
+      "ringcentralMode": "browser",
+      "bareIdPlatform": "ask"
+    },
+    "schema": [
+      {
+        "key": "teamsMode",
+        "type": "enum",
+        "label": "Teams",
+        "options": ["desktop", "browser", "webapp"],
+        "defaultValue": "desktop",
+        "description": "How a Teams link opens. desktop uses teams-for-linux when that app is installed."
+      },
+      {
+        "key": "zoomMode",
+        "type": "enum",
+        "label": "Zoom",
+        "options": ["desktop", "browser", "webapp"],
+        "defaultValue": "desktop",
+        "description": "How a Zoom link opens. desktop uses the Zoom app when it is installed."
+      },
+      {
+        "key": "meetMode",
+        "type": "enum",
+        "label": "Google Meet",
+        "options": ["browser", "webapp"],
+        "defaultValue": "browser",
+        "description": "How a Google Meet link opens."
+      },
+      {
+        "key": "webexMode",
+        "type": "enum",
+        "label": "Webex",
+        "options": ["browser", "webapp"],
+        "defaultValue": "browser",
+        "description": "How a Webex link opens."
+      },
+      {
+        "key": "gotoMode",
+        "type": "enum",
+        "label": "GoTo",
+        "options": ["browser", "webapp"],
+        "defaultValue": "browser",
+        "description": "How a GoTo link opens."
+      },
+      {
+        "key": "jitsiMode",
+        "type": "enum",
+        "label": "Jitsi",
+        "options": ["browser", "webapp"],
+        "defaultValue": "browser",
+        "description": "How a Jitsi link opens."
+      },
+      {
+        "key": "wherebyMode",
+        "type": "enum",
+        "label": "Whereby",
+        "options": ["browser", "webapp"],
+        "defaultValue": "browser",
+        "description": "How a Whereby link opens."
+      },
+      {
+        "key": "chimeMode",
+        "type": "enum",
+        "label": "Amazon Chime",
+        "options": ["browser", "webapp"],
+        "defaultValue": "browser",
+        "description": "How an Amazon Chime link opens."
+      },
+      {
+        "key": "ringcentralMode",
+        "type": "enum",
+        "label": "RingCentral",
+        "options": ["browser", "webapp"],
+        "defaultValue": "browser",
+        "description": "How a RingCentral link opens."
+      },
+      {
+        "key": "bareIdPlatform",
+        "type": "enum",
+        "label": "Default platform for bare meeting IDs",
+        "options": ["ask", "zoom", "teams", "goto"],
+        "defaultValue": "ask",
+        "description": "ask shows Zoom, Teams, and GoTo buttons. A platform skips that question."
+      }
+    ]
   }
 }

@@ -1,5 +1,15 @@
 #!/usr/bin/env bash
+# python3 -I leaves the repo off sys.path. The runner adds this repo only.
 set -euo pipefail
 
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-python3 "$root/test_parse.py"
+cd "$root"
+exec python3 -I -S -c '
+import sys
+import unittest
+
+sys.path.insert(0, ".")
+suite = unittest.defaultTestLoader.discover("tests", pattern="test_*.py", top_level_dir=".")
+result = unittest.TextTestRunner(verbosity=2).run(suite)
+sys.exit(0 if result.wasSuccessful() else 1)
+'

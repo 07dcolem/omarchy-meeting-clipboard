@@ -1,0 +1,4 @@
+https://example.webex.com/meet/roomname
+https://example.webex.com/join/otherroom
+https://example.webex.com/example/j.php?MTID=abc123
+https://example.webex.com/wbxmjs/joinservice/sites/example/meeting/download/abc

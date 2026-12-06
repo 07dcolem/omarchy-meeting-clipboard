@@ -1,0 +1,1 @@
+zoommtg://zoom.us/join?action=join&confno=81234567890&pwd=TokenOnly

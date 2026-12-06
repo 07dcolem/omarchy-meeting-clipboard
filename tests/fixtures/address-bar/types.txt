@@ -1,0 +1,5 @@
+text/plain;charset=utf-8
+text/plain
+UTF8_STRING
+TEXT
+STRING
