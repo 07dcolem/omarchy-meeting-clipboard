@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 - 2026-12-05
+
+- The README screenshot shows the confirmation panel and the settings panel at the default launch modes.
+
+
 ## 0.2.0 - 2026-12-05
 
 - A left click reads the clipboard once and opens a confirmation panel before a meeting starts. The panel names the platform, the host, and the launch mode.
