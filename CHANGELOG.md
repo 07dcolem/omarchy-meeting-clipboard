@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 - 2026-12-06
+
+- The README now has a disclaimer: this is an unofficial community plugin, not affiliated with any of the meeting apps.
+
+
 ## 0.2.1 - 2026-12-05
 
 - The README screenshot shows the confirmation panel and the settings panel at the default launch modes.

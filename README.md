@@ -113,6 +113,14 @@ Omarchy 4.6.0.
 
 The tests use stand-in clipboard tools and do not start Zoom, Teams, or a browser.
 
+## Disclaimer
+
+Meeting clipboard is an independent, unofficial community plugin. It is not affiliated with, endorsed by, or sponsored by Microsoft (Teams), Zoom, Google (Meet), Cisco (Webex), GoTo, Jitsi/8x8, Whereby, Amazon (Chime), RingCentral, or the teams-for-linux project. Product names and trademarks belong to their owners and are used only to describe compatibility.
+
+This plugin is provided as-is under the [MIT License](LICENSE), with no warranty. Use is at your own risk.
+
+It only reads the clipboard when you click, and it opens links in apps you already have installed. It does not sign in, record, or connect to any meeting service itself. You are responsible for following your organization's and each meeting service's terms and policies.
+
 ## License
 
 [MIT](LICENSE). Copyright (c) 2026 Dylan Coleman.
